@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="t d">
+<title id="t">Campus360 core data relationships</title><desc id="d">Institution and academic structure connect to student enrollments, faculty assignments, class sessions, attendance, exams and results. Fee invoices connect to verified payments and audit history.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#67e8f9"/></marker><style>text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#e2e8f0}.h{font-size:22px;font-weight:700}.s{font-size:15px;fill:#cbd5e1}.n{fill:#1e293b;stroke:#64748b;stroke-width:1.5;rx:16}.g{fill:#164e63;stroke:#22d3ee;stroke-width:1.5;rx:16}.f{fill:#14532d;stroke:#4ade80;stroke-width:1.5;rx:16}.l{fill:none;stroke:#67e8f9;stroke-width:2.5;marker-end:url(#ar)}</style></defs>
+<rect width="1200" height="620" rx="26" fill="url(#bg)"/><text x="55" y="55" class="h" font-size="30">CAMPUS360 · CORE DATA RELATIONSHIPS</text><text x="55" y="85" class="s">Conceptual flow across shared institutional records</text>
+<rect x="55" y="135" width="220" height="90" class="n"/><text x="165" y="172" text-anchor="middle" class="h">Institution</text><text x="165" y="200" text-anchor="middle" class="s">Departments · Programs</text>
+<rect x="345" y="135" width="220" height="90" class="n"/><text x="455" y="172" text-anchor="middle" class="h">Academic structure</text><text x="455" y="200" text-anchor="middle" class="s">Cohorts · Subjects · Terms</text>
+<rect x="635" y="135" width="220" height="90" class="g"/><text x="745" y="172" text-anchor="middle" class="h">Student enrollment</text><text x="745" y="200" text-anchor="middle" class="s">Student ↔ cohort</text>
+<rect x="925" y="135" width="220" height="90" class="n"/><text x="1035" y="172" text-anchor="middle" class="h">Faculty assignment</text><text x="1035" y="200" text-anchor="middle" class="s">Faculty ↔ subject</text>
+<path d="M275 180H340M565 180H630M855 180H920" class="l"/>
+<rect x="345" y="325" width="220" height="90" class="g"/><text x="455" y="362" text-anchor="middle" class="h">Class sessions</text><text x="455" y="390" text-anchor="middle" class="s">Scheduled teaching</text>
+<rect x="635" y="325" width="220" height="90" class="g"/><text x="745" y="362" text-anchor="middle" class="h">Attendance</text><text x="745" y="390" text-anchor="middle" class="s">Session + enrollment</text>
+<rect x="925" y="325" width="220" height="90" class="f"/><text x="1035" y="362" text-anchor="middle" class="h">Exams & results</text><text x="1035" y="390" text-anchor="middle" class="s">Assessment + regulation</text>
+<path d="M1035 225V275H455V320M565 370H630M855 370H920" class="l"/>
+<rect x="55" y="475" width="220" height="90" class="f"/><text x="165" y="512" text-anchor="middle" class="h">Fee invoice</text><text x="165" y="540" text-anchor="middle" class="s">Student charges</text>
+<rect x="345" y="475" width="220" height="90" class="f"/><text x="455" y="512" text-anchor="middle" class="h">Verified payment</text><text x="455" y="540" text-anchor="middle" class="s">Provider event + receipt</text>
+<rect x="635" y="475" width="220" height="90" class="n"/><text x="745" y="512" text-anchor="middle" class="h">Audit history</text><text x="745" y="540" text-anchor="middle" class="s">Actor · action · time</text>
+<path d="M165 225V470M275 520H340M565 520H630" class="l"/>
+<text x="900" y="510" class="s">All links are subject to</text><text x="900" y="535" class="s">institution scope and RBAC.</text></svg>
