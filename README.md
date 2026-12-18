@@ -1,6 +1,6 @@
 # Campus360 — College ERP Management System
 
-> **Current status: active implementation.** The starter, database foundation, initial authentication/authorization, institution administration, student, faculty and academic-structure APIs are committed. Most ERP workflows are still pending; see the [25-phase roadmap](docs/roadmap/README.md).
+> **Current status: active implementation.** The starter, database foundation, initial authentication/authorization, institution administration, student, faculty, academic-structure and attendance APIs are committed. Most ERP workflows are still pending; see the [25-phase roadmap](docs/roadmap/README.md).
 
 Campus360 is a configurable College ERP for engineering institutions. The target product unifies admissions, student and faculty records, academics, attendance, examinations, fees, timetable, library, placements and campus services in one role-aware web application.
 
@@ -9,8 +9,8 @@ Campus360 is a configurable College ERP for engineering institutions. The target
 - Frontend: React, Vite, React Router, Axios, Lucide React
 - Backend: Node.js, Express
 - Database: MongoDB, Mongoose (institution, academic, student and faculty models)
-- Security foundation: Helmet, CORS configuration, centralized error handling
-- Planned next: Zod validation, authentication, server-side RBAC, automated tests and integration adapters
+- Security foundation: Helmet, CORS, bcrypt password hashing, JWT authentication, role/permission checks and institution scoping
+- Automated backend tests and GitHub Actions CI
 - Planned hosting: Vercel, Render and MongoDB Atlas, subject to validation
 
 ## Run locally
@@ -103,10 +103,11 @@ The application uses a **modular monolith**: React calls a versioned Express RES
 | Architecture diagrams | SVG diagrams committed |
 | React frontend scaffold | Implemented; build verification pending |
 | Express API and health endpoint | Implemented; runtime verification pending |
-| MongoDB connection foundation | Implemented; domain schemas pending |
-| Authentication and RBAC | Not implemented |
-| ERP business modules | Not implemented |
-| Automated backend tests and CI | Implemented; latest workflow result pending |
+| Database models | Institution, academic year, department, program, student, faculty, academic term, subject and attendance models committed |
+| Authentication | Initial JWT login and bootstrap implemented; production hardening remains |
+| Authorization | Role/permission and institution-scope foundations implemented; full record-level coverage remains |
+| ERP business APIs | Institution, student, faculty, academic structure and attendance APIs committed; remaining modules pending |
+| Automated backend tests and CI | CI pipeline configured; latest workflow result pending |
 | Production deployment | Not configured |
 
 A milestone is complete only after its code, integration and acceptance tests work. The implementation roadmap records the exit criteria for each phase.
