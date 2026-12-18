@@ -1,6 +1,6 @@
 # Campus360 — College ERP Management System
 
-> **Current status: active implementation.** The starter, database foundation, and initial authentication/authorization foundations are committed. Most ERP business modules are still pending; see the [25-phase roadmap](docs/roadmap/README.md).
+> **Current status: active implementation.** The starter, database foundation, initial authentication/authorization, institution administration, student, faculty and academic-structure APIs are committed. Most ERP workflows are still pending; see the [25-phase roadmap](docs/roadmap/README.md).
 
 Campus360 is a configurable College ERP for engineering institutions. The target product unifies admissions, student and faculty records, academics, attendance, examinations, fees, timetable, library, placements and campus services in one role-aware web application.
 
@@ -8,7 +8,7 @@ Campus360 is a configurable College ERP for engineering institutions. The target
 
 - Frontend: React, Vite, React Router, Axios, Lucide React
 - Backend: Node.js, Express
-- Database: MongoDB, Mongoose (connection foundation included; domain schemas pending)
+- Database: MongoDB, Mongoose (institution, academic, student and faculty models)
 - Security foundation: Helmet, CORS configuration, centralized error handling
 - Planned next: Zod validation, authentication, server-side RBAC, automated tests and integration adapters
 - Planned hosting: Vercel, Render and MongoDB Atlas, subject to validation
