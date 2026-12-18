@@ -106,7 +106,7 @@ The application uses a **modular monolith**: React calls a versioned Express RES
 | MongoDB connection foundation | Implemented; domain schemas pending |
 | Authentication and RBAC | Not implemented |
 | ERP business modules | Not implemented |
-| Automated tests and CI | Not implemented |
+| Automated backend tests and CI | Implemented; latest workflow result pending |
 | Production deployment | Not configured |
 
 A milestone is complete only after its code, integration and acceptance tests work. The implementation roadmap records the exit criteria for each phase.
