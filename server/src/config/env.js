@@ -1,6 +1,6 @@
 import "dotenv/config";
 
-const requiredInProduction = ["MONGODB_URI"];
+const requiredInProduction = ["MONGODB_URI", "JWT_SECRET"];
 
 export function loadEnv() {
   if (process.env.NODE_ENV === "production") {
@@ -15,5 +15,7 @@ export function loadEnv() {
     port: Number(process.env.PORT || 5000),
     clientUrl: process.env.CLIENT_URL || "http://localhost:5173",
     mongoUri: process.env.MONGODB_URI || "",
+    jwtSecret: process.env.JWT_SECRET || "development-only-change-this-secret-before-deploying",
+    jwtExpiresIn: process.env.JWT_EXPIRES_IN || "8h",
   };
 }
