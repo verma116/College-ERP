@@ -10,7 +10,7 @@ This roadmap defines delivery sequence and verification gates. A phase is not co
 | 04 | Authentication | User model, password hashing, JWT login, bearer middleware, role gate | In progress — JWT login and middleware implemented; logout/reset/revocation remain |
 | 05 | Authorization | Role gate middleware foundation | In progress — permission catalog and institution-scope helpers implemented; record-level checks remain |
 | 06 | Administration | Institution, departments, academic years and programs API | Initial API committed; CI verification pending; campuses/audit/UI remain |
-| 07 | Students | Admissions, profiles, guardians, enrollment | Admission-to-enrollment workflow passes |
+| 07 | Students | Student model and institution-scoped management API | Initial record API committed; admission/guardian lifecycle pending |
 | 08 | Faculty | Profiles, departments, assignments, workload | Faculty lifecycle works |
 | 09 | Academics | Programs, terms, subjects, curriculum | Cohort/curriculum setup works |
 | 10 | Attendance | Sessions, records, corrections, reports | Duplicate/access tests pass |
