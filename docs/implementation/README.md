@@ -3,7 +3,7 @@
 This section maps each implementation milestone to exact repository paths, setup commands, source code and verification steps.
 
 ## Current source baseline
-The repository contains a runnable Phase 02 starter scaffold:
+The repository contains the Phase 02 starter scaffold, Phase 03 database foundation and an initial Phase 04 authentication implementation:
 - React/Vite frontend.
 - Express API with health endpoint.
 - Environment configuration.
