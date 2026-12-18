@@ -11,7 +11,7 @@ export const studentController = {
     const pageNumber = Math.max(1, Number.parseInt(page, 10) || 1);
     const pageSize = Math.min(100, Math.max(1, Number.parseInt(limit, 10) || 20));
     const filter = { institution: req.params.institutionId };
-    if (status) filter.enrollmentStatus = status;
+    if (status && ["active", "graduated", "withdrawn", "suspended"].includes(status)) filter.enrollmentStatus = status;
     if (search.trim()) filter.fullName = { $regex: search.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), $options: "i" };
 
     const [items, total] = await Promise.all([
@@ -35,7 +35,7 @@ export const studentController = {
       return res.status(400).json({ success: false, message: "Department, program and academic year must belong to this institution and match each other." });
     }
 
-    const student = await Student.create({ ...req.body, institution: institutionId });
+    const student = await Student.create({\n      institution: institutionId,\n      admissionNumber: req.body.admissionNumber,\n      fullName: req.body.fullName,\n      email: req.body.email,\n      phone: req.body.phone,\n      dateOfBirth: req.body.dateOfBirth,\n      department: req.body.department,\n      program: req.body.program,\n      academicYear: req.body.academicYear,\n      admissionDate: req.body.admissionDate,\n      enrollmentStatus: req.body.enrollmentStatus,\n    });
     res.status(201).json({ success: true, data: student });
   }),
 
