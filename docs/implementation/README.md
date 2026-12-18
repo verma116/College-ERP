@@ -3,14 +3,16 @@
 This section maps each implementation milestone to exact repository paths, setup commands, source code and verification steps.
 
 ## Current source baseline
-The repository contains the Phase 02 starter scaffold, Phase 03 database foundation, and initial Phase 04/05 identity and authorization foundations:
+The repository contains the Phase 02 starter scaffold, Phase 03 database foundation, initial Phase 04/05 identity and authorization foundations, and initial Phase 06–09 domain APIs:
 - React/Vite frontend and Express API.
 - Mongoose institution, department, academic-year, program, student and faculty models plus demo seed.
 - User model with bcrypt password hashing.
 - JWT login, authenticated profile endpoint, bearer authentication and login throttling.
 - One-time first-super-admin bootstrap command.
 - Role and permission middleware plus institution-scope helpers.
-- Institution, student and faculty APIs with route-access tests.\n- Academic term and curriculum subject models with institution-bound validation.\n- Automated backend tests and GitHub Actions CI.
+- Institution, student and faculty APIs with route-access tests.
+- Academic term and curriculum subject models with institution-bound validation.
+- Automated backend tests and GitHub Actions CI.
 
 ## Guides
 - [Phase 02 — Project setup and first run](phase-02-project-setup.md)
