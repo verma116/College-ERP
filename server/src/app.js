@@ -8,6 +8,7 @@ import { authRouter } from "./modules/auth/auth.routes.js";
 import { institutionRouter } from "./modules/institutions/institution.routes.js";
 import { studentRouter } from "./modules/students/student.routes.js";
 import { facultyRouter } from "./modules/faculty/faculty.routes.js";
+import { academicsRouter } from "./modules/academics/academics.routes.js";
 
 export function createApp(config) {
   const app = express();
@@ -29,6 +30,7 @@ export function createApp(config) {
   app.use("/api/v1/institutions", institutionRouter(config));
   app.use("/api/v1/institutions/:institutionId/students", studentRouter(config));
   app.use("/api/v1/institutions/:institutionId/faculty", facultyRouter(config));
+  app.use("/api/v1/institutions/:institutionId/academics", academicsRouter(config));
 
   app.get("/", (req, res) => {
     res.json({
