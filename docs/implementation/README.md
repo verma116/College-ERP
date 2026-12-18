@@ -18,6 +18,7 @@ The repository contains the Phase 02 starter scaffold, Phase 03 database foundat
 - [Phase 04 — Authentication](phase-04-authentication.md)
 - [Phase 05 — Authorization](phase-05-authorization.md)
 - [Phase 06 — Institution administration](phase-06-institution-administration.md)
+- [Phase 07 — Student records](phase-07-students.md)
 
 ## How implementation documentation will be organized
 Each phase guide should include:
