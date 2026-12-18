@@ -3,7 +3,7 @@
 This section maps each implementation milestone to exact repository paths, setup commands, source code and verification steps.
 
 ## Current source baseline
-The repository contains the Phase 02 starter scaffold, Phase 03 database foundation, initial Phase 04/05 identity and authorization foundations, and initial Phase 06–09 domain APIs:
+The repository contains the Phase 02 starter scaffold, Phase 03 database foundation, initial Phase 04/05 identity and authorization foundations, and initial Phase 06–10 domain APIs:
 - React/Vite frontend and Express API.
 - Mongoose institution, department, academic-year, program, student and faculty models plus demo seed.
 - User model with bcrypt password hashing.
