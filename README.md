@@ -8,7 +8,7 @@ Campus360 is a configurable College ERP for engineering institutions. The target
 
 - Frontend: React, Vite, React Router, Axios, Lucide React
 - Backend: Node.js, Express
-- Database: MongoDB, Mongoose (institution, academic, student and faculty models)
+- Database: MongoDB, Mongoose (institution, academic, student, faculty and attendance models)
 - Security foundation: Helmet, CORS, bcrypt password hashing, JWT authentication, role/permission checks and institution scoping
 - Automated backend tests and GitHub Actions CI
 - Planned hosting: Vercel, Render and MongoDB Atlas, subject to validation
@@ -101,8 +101,8 @@ The application uses a **modular monolith**: React calls a versioned Express RES
 |---|---|
 | Product and engineering documentation | Baseline committed |
 | Architecture diagrams | SVG diagrams committed |
-| React frontend scaffold | Implemented; build verification pending |
-| Express API and health endpoint | Implemented; runtime verification pending |
+| React frontend scaffold | CI build passed |
+| Express API and health endpoint | Backend tests passed in CI; live MongoDB integration remains unverified |
 | Database models | Institution, academic year, department, program, student, faculty, academic term, subject and attendance models committed |
 | Authentication | Initial JWT login and bootstrap implemented; production hardening remains |
 | Authorization | Role/permission and institution-scope foundations implemented; full record-level coverage remains |
