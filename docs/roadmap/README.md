@@ -6,9 +6,9 @@ This roadmap defines delivery sequence and verification gates. A phase is not co
 |---:|---|---|---|
 | 01 | Requirements and planning | Scope, personas, workflows, requirements | Baseline reviewed |
 | 02 | Project setup | React/Vite, Express, Git, environment config | Both apps run and health endpoint works |
-| 03 | Database | Mongoose connection, schemas, indexes, seeds | Persistence and constraints tested |
-| 04 | Authentication | Login, logout, sessions, password reset | Authentication tests pass |
-| 05 | Authorization | Roles, permissions, resource scope | Access matrix tests pass |
+| 03 | Database | Mongoose connection, schemas, indexes, seeds | <badge>CI passed</badge> (schema tests; live DB integration pending) |
+| 04 | Authentication | User model, password hashing, JWT login, bearer middleware, role gate | In progress — CI verification pending; logout/reset/revocation remain |
+| 05 | Authorization | Role gate middleware foundation | In progress — permission catalog and record/institution scopes remain |
 | 06 | Administration | Institution, campus, departments, settings | Authorized configuration works |
 | 07 | Students | Admissions, profiles, guardians, enrollment | Admission-to-enrollment workflow passes |
 | 08 | Faculty | Profiles, departments, assignments, workload | Faculty lifecycle works |
