@@ -1,22 +1,57 @@
 # Campus360 — College ERP Management System
 
-> **Status: Documentation baseline.** This repository currently defines the proposed product, architecture and implementation plan. The application source code and features are not yet implemented.
+> **Current status: runnable starter foundation.** The React/Vite frontend and Express API scaffold are committed. The full ERP modules are planned and will be implemented incrementally with working code and tests. Do not interpret a planned module as a delivered feature.
 
-Campus360 is a planned, configurable College ERP for engineering institutions. It aims to unify admissions, student and faculty records, academics, attendance, examinations, fees, timetable, library, placements and campus services in one role-aware web application.
+Campus360 is a configurable College ERP for engineering institutions. The target product unifies admissions, student and faculty records, academics, attendance, examinations, fees, timetable, library, placements and campus services in one role-aware web application.
 
 ## Technology
 
 - Frontend: React, Vite, React Router, Axios, Lucide React
 - Backend: Node.js, Express
-- Database: MongoDB, Mongoose
-- Validation: Zod
-- Authentication: secure HTTP-only cookie-based sessions or short-lived JWT access tokens
-- Testing: Vitest, Supertest, React Testing Library; browser E2E tooling to be selected
+- Database: MongoDB, Mongoose (connection foundation included; domain schemas pending)
+- Security foundation: Helmet, CORS configuration, centralized error handling
+- Planned next: Zod validation, authentication, server-side RBAC, automated tests and integration adapters
 - Planned hosting: Vercel, Render and MongoDB Atlas, subject to validation
+
+## Run locally
+
+Prerequisites: Node.js LTS, npm, Git and (for database connectivity) MongoDB.
+
+```powershell
+git clone https://github.com/verma116/College-ERP.git
+cd College-ERP
+
+# Frontend dependencies
+cd client
+npm install
+cd ..
+
+# Backend dependencies
+cd server
+Copy-Item .env.example .env
+npm install
+cd ..
+```
+
+Start the API in PowerShell terminal 1:
+
+```powershell
+cd server
+npm run dev
+```
+
+Start the frontend in PowerShell terminal 2:
+
+```powershell
+cd client
+npm run dev
+```
+
+Open http://localhost:5173. Verify the API at http://localhost:5000/api/v1/health. Detailed instructions and troubleshooting are in [Phase 02 setup guide](docs/implementation/phase-02-project-setup.md).
 
 ## Architecture
 
-The proposed architecture is a **modular monolith**. React calls a versioned Express REST API (`/api/v1`). The API applies authentication, authorization and validation before domain services access MongoDB or integration adapters. Provider-specific integrations (payments, email, file storage and biometric devices) remain behind adapters.
+The application uses a **modular monolith**: React calls a versioned Express REST API (`/api/v1`). The API applies cross-cutting middleware before domain services access MongoDB or external integration adapters.
 
 ![Campus360 architecture](docs/assets/campus360-architecture.svg)
 
@@ -42,33 +77,39 @@ The proposed architecture is a **modular monolith**. React calls a versioned Exp
 18. Notices and notifications
 19. Reports and audit
 
-## Documentation
+## Documentation and code map
 
-| Document | Description |
+| Area | Repository path |
 |---|---|
-| [Requirements](docs/requirements/README.md) | Product scope, functional and non-functional requirements |
-| [Architecture](docs/architecture/README.md) | Layers, module boundaries, integrations and decisions |
-| [Modules](docs/modules/README.md) | Feature scope and rules for each ERP module |
-| [Database](docs/database/README.md) | Proposed collections, relationships, constraints and examples |
-| [Workflows](docs/workflows/README.md) | Cross-module business workflows |
-| [API design](docs/api/README.md) | REST conventions, response envelopes and validation |
-| [Security](docs/security/README.md) | Authentication, authorization, privacy and audit controls |
-| [Testing](docs/testing/README.md) | Test layers, critical scenarios and definition of done |
-| [Deployment](docs/deployment/README.md) | Environment and production deployment plan |
-| [Roadmap](docs/roadmap/README.md) | All 25 implementation phases and exit criteria |
+| Product requirements | [docs/requirements](docs/requirements/README.md) |
+| Architecture | [docs/architecture](docs/architecture/README.md) |
+| Module specifications | [docs/modules](docs/modules/README.md) |
+| Database design | [docs/database](docs/database/README.md) |
+| Business workflows | [docs/workflows](docs/workflows/README.md) |
+| API conventions | [docs/api](docs/api/README.md) |
+| Security | [docs/security](docs/security/README.md) |
+| Testing strategy | [docs/testing](docs/testing/README.md) |
+| Deployment | [docs/deployment](docs/deployment/README.md) |
+| 25-phase roadmap | [docs/roadmap](docs/roadmap/README.md) |
+| Implementation guides and commands | [docs/implementation](docs/implementation/README.md) |
+| Frontend source | [client/src](client/src) |
+| Backend source | [server/src](server/src) |
 
 ## Repository status
 
 | Area | Status |
 |---|---|
-| Product scope and documentation | Baseline created |
-| Architecture and conceptual data model | Proposed; subject to implementation review |
-| Frontend and backend source | Not yet implemented |
-| Database schemas and APIs | Not yet implemented |
-| Integrations and automated tests | Not yet implemented |
-| Production deployment | Not yet configured |
+| Product and engineering documentation | Baseline committed |
+| Architecture diagrams | SVG diagrams committed |
+| React frontend scaffold | Implemented; build verification pending |
+| Express API and health endpoint | Implemented; runtime verification pending |
+| MongoDB connection foundation | Implemented; domain schemas pending |
+| Authentication and RBAC | Not implemented |
+| ERP business modules | Not implemented |
+| Automated tests and CI | Not implemented |
+| Production deployment | Not configured |
 
-A milestone is complete only after its code, integration and acceptance tests work. Planned capabilities in these documents must not be interpreted as already delivered functionality.
+A milestone is complete only after its code, integration and acceptance tests work. The implementation roadmap records the exit criteria for each phase.
 
 ## Design principles
 
