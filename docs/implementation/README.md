@@ -3,18 +3,20 @@
 This section maps each implementation milestone to exact repository paths, setup commands, source code and verification steps.
 
 ## Current source baseline
-The repository contains the Phase 02 starter scaffold, Phase 03 database foundation and an initial Phase 04 authentication implementation:
-- React/Vite frontend.
-- Express API with health endpoint.
-- Environment configuration.
-- Optional MongoDB connection hook.
-- Central 404/error middleware.
-- Premium dark dashboard shell.
-
-The MongoDB connection is optional at this initial scaffold stage; no business collections or authentication have been implemented.
+The repository contains the Phase 02 starter scaffold, Phase 03 database foundation, and initial Phase 04/05 identity and authorization foundations:
+- React/Vite frontend and Express API.
+- Mongoose institution, department, academic-year and program models plus demo seed.
+- User model with bcrypt password hashing.
+- JWT login, authenticated profile endpoint, bearer authentication and login throttling.
+- One-time first-super-admin bootstrap command.
+- Role and permission middleware plus institution-scope helpers.
+- Automated backend tests and GitHub Actions CI.
 
 ## Guides
 - [Phase 02 — Project setup and first run](phase-02-project-setup.md)
+- [Phase 03 — Database foundation](phase-03-database-foundation.md)
+- [Phase 04 — Authentication](phase-04-authentication.md)
+- [Phase 05 — Authorization](phase-05-authorization.md)
 
 ## How implementation documentation will be organized
 Each phase guide should include:
@@ -29,4 +31,4 @@ Each phase guide should include:
 9. Acceptance checklist.
 10. Git commit command.
 
-Planned guides will be added in dependency order: database foundation, authentication, authorization, institution setup, students, faculty, academics, attendance, examinations, finance and remaining modules. A module is marked implemented only after its source and tests are present and verified.
+Further guides will be added in dependency order: institution administration, students, faculty, academics, attendance, examinations, finance and remaining modules. A module is marked implemented only after its source and tests are present and verified.
