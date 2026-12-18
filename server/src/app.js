@@ -9,6 +9,7 @@ import { institutionRouter } from "./modules/institutions/institution.routes.js"
 import { studentRouter } from "./modules/students/student.routes.js";
 import { facultyRouter } from "./modules/faculty/faculty.routes.js";
 import { academicsRouter } from "./modules/academics/academics.routes.js";
+import { attendanceRouter } from "./modules/attendance/attendance.routes.js";
 
 export function createApp(config) {
   const app = express();
@@ -31,6 +32,7 @@ export function createApp(config) {
   app.use("/api/v1/institutions/:institutionId/students", studentRouter(config));
   app.use("/api/v1/institutions/:institutionId/faculty", facultyRouter(config));
   app.use("/api/v1/institutions/:institutionId/academics", academicsRouter(config));
+  app.use("/api/v1/institutions/:institutionId/attendance", attendanceRouter(config));
 
   app.get("/", (req, res) => {
     res.json({
