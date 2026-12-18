@@ -10,7 +10,7 @@ The repository contains the Phase 02 starter scaffold, Phase 03 database foundat
 - JWT login, authenticated profile endpoint, bearer authentication and login throttling.
 - One-time first-super-admin bootstrap command.
 - Role and permission middleware plus institution-scope helpers.
-- Institution, student and faculty APIs with route-access tests.\n- Automated backend tests and GitHub Actions CI.
+- Institution, student and faculty APIs with route-access tests.\n- Academic term and curriculum subject models with institution-bound validation.\n- Automated backend tests and GitHub Actions CI.
 
 ## Guides
 - [Phase 02 — Project setup and first run](phase-02-project-setup.md)
@@ -20,6 +20,7 @@ The repository contains the Phase 02 starter scaffold, Phase 03 database foundat
 - [Phase 06 — Institution administration](phase-06-institution-administration.md)
 - [Phase 07 — Student records](phase-07-students.md)
 - [Phase 08 — Faculty records](phase-08-faculty.md)
+- [Phase 09 — Academic structure](phase-09-academics.md)
 
 ## How implementation documentation will be organized
 Each phase guide should include:
