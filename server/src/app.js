@@ -5,6 +5,7 @@ import morgan from "morgan";
 import { notFoundHandler } from "./middleware/notFound.js";
 import { errorHandler } from "./middleware/errorHandler.js";
 import { authRouter } from "./modules/auth/auth.routes.js";
+import { institutionRouter } from "./modules/institutions/institution.routes.js";
 
 export function createApp(config) {
   const app = express();
@@ -23,6 +24,7 @@ export function createApp(config) {
   }
 
   app.use("/api/v1/auth", authRouter(config));
+  app.use("/api/v1/institutions", institutionRouter(config));
 
   app.get("/", (req, res) => {
     res.json({
