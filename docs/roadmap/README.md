@@ -61,11 +61,11 @@ Build admission application, review, approval, registration, profile, guardian a
 **Exit:** approved application creates one correctly linked student record.
 
 ### Phase 08 — Faculty
-Build faculty profile, employee identity, department and subject assignments.  
-**Exit:** faculty can access only assigned resources.
+Initial faculty profile CRUD API is implemented with institution-scoped employee IDs, email uniqueness, department validation, status, employment type and qualifications. Faculty account provisioning, subject/class assignments and workload remain pending.  
+**Exit:** faculty can access only assigned resources and all assignment scopes are tested.
 
 ### Phase 09 — Academics
-Build academic year, term, cohort, curriculum, subjects, credits and regulation versions.  
+Initial academic term and curriculum subject APIs are implemented. Terms are bounded by academic-year dates; subjects are validated against institution, department, program, academic year and term. Cohorts, enrollment, prerequisites, curriculum approval/version publishing and grading regulations remain pending.  
 **Exit:** students enroll against correct curriculum versions.
 
 ### Phase 10 — Attendance
