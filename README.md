@@ -1,6 +1,6 @@
 # Campus360 — College ERP Management System
 
-> **Current status: runnable starter foundation.** The React/Vite frontend and Express API scaffold are committed. The full ERP modules are planned and will be implemented incrementally with working code and tests. Do not interpret a planned module as a delivered feature.
+> **Current status: active implementation.** The starter, database foundation, and initial authentication/authorization foundations are committed. Most ERP business modules are still pending; see the [25-phase roadmap](docs/roadmap/README.md).
 
 Campus360 is a configurable College ERP for engineering institutions. The target product unifies admissions, student and faculty records, academics, attendance, examinations, fees, timetable, library, placements and campus services in one role-aware web application.
 
@@ -47,7 +47,7 @@ cd client
 npm run dev
 ```
 
-Open http://localhost:5173. Verify the API at http://localhost:5000/api/v1/health. Detailed instructions and troubleshooting are in [Phase 02 setup guide](docs/implementation/phase-02-project-setup.md).
+Open http://localhost:5173. Verify the API at http://localhost:5000/api/v1/health. Detailed instructions and troubleshooting are in the [Phase 02 setup guide](docs/implementation/phase-02-project-setup.md). Database and identity guides are indexed in [implementation docs](docs/implementation/README.md).
 
 ## Architecture
 
