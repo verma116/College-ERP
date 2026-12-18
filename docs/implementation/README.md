@@ -11,7 +11,7 @@ The repository contains the Phase 02 starter scaffold, Phase 03 database foundat
 - One-time first-super-admin bootstrap command.
 - Role and permission middleware plus institution-scope helpers.
 - Institution, student and faculty APIs with route-access tests.
-- Academic term and curriculum subject models with institution-bound validation.
+- Academic term and curriculum subject models with institution-bound validation.\n- Attendance session and record APIs with duplicate prevention and student/program checks.
 - Automated backend tests and GitHub Actions CI.
 
 ## Guides
@@ -23,6 +23,7 @@ The repository contains the Phase 02 starter scaffold, Phase 03 database foundat
 - [Phase 07 — Student records](phase-07-students.md)
 - [Phase 08 — Faculty records](phase-08-faculty.md)
 - [Phase 09 — Academic structure](phase-09-academics.md)
+- [Phase 10 — Attendance](phase-10-attendance.md)
 
 ## How implementation documentation will be organized
 Each phase guide should include:
