@@ -12,7 +12,7 @@ This phase adds credential-based authentication for Campus360:
 - Login rate limiting.
 - JWT configuration through environment variables.
 
-Public self-registration is intentionally not enabled. College ERP accounts should be provisioned by an authorized administrator in a later administration/user-management workflow. This avoids allowing an anonymous visitor to register as an administrator.
+Public self-registration is intentionally not enabled. A one-time bootstrap command creates the first super administrator from environment variables; subsequent accounts must be provisioned through a future authorized administration workflow. The bootstrap command refuses to run after a super administrator exists.
 
 ## Environment
 
@@ -75,3 +75,17 @@ The test suite runs without a live database. Login against a real user requires 
 - This initial release uses bearer access tokens. Refresh-token rotation, password reset, MFA, account lockout, session revocation, and audit events are follow-up security work and must be completed before production use.
 - The token is a bearer credential: keep it private and use HTTPS in deployed environments.
 - Do not use the development fallback JWT secret in production. Production startup requires `JWT_SECRET` and `MONGODB_URI`.
+
+## First administrator bootstrap
+
+Set these values only in the current PowerShell session (do not commit them):
+
+```powershell
+$env:BOOTSTRAP_ADMIN_NAME = "Campus360 Administrator"
+$env:BOOTSTRAP_ADMIN_EMAIL = "admin@example.edu"
+$env:BOOTSTRAP_ADMIN_PASSWORD = "use-a-unique-password-of-at-least-14-characters"
+npm run create-admin
+Remove-Item Env:BOOTSTRAP_ADMIN_NAME, Env:BOOTSTRAP_ADMIN_EMAIL, Env:BOOTSTRAP_ADMIN_PASSWORD
+```
+
+Run this from the `server` directory after MongoDB is available and `server/.env` is configured. The command creates only the first `super_admin`; it refuses to replace or create another super administrator once one exists. The password is hashed by the User model before storage.
