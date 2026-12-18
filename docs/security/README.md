@@ -3,13 +3,13 @@
 Security is a cross-cutting requirement for every Campus360 module.
 
 ## 1. Identity and sessions
-- Hash passwords using a modern password-hashing library such as bcrypt or Argon2.
+- Hash passwords using bcrypt (12 salt rounds in the current account model).
 - Never store plaintext passwords or password-reset secrets.
 - Prefer secure, HTTP-only cookies for browser sessions.
 - Set Secure in production and select SameSite settings based on deployment topology.
 - Protect cookie-authenticated state-changing requests against CSRF.
 - Expire, rotate and revoke sessions appropriately.
-- Rate-limit login and password-reset attempts.
+- Rate-limit login attempts (10 attempts per 15-minute window in the current API).
 
 ## 2. Authorization
 - Enforce authorization in the backend for every protected operation.
