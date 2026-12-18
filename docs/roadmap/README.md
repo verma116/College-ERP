@@ -13,7 +13,7 @@ This roadmap defines delivery sequence and verification gates. A phase is not co
 | 07 | Students | Student model and institution-scoped management API | Initial record API committed; admission/guardian lifecycle pending |
 | 08 | Faculty | Faculty profile model and institution-scoped CRUD API | Initial profile API committed; account provisioning/teaching assignments/workload pending |
 | 09 | Academics | Academic term and curriculum subject models plus initial APIs | Initial term/subject APIs committed; enrollment/prerequisites/version approval pending |
-| 10 | Attendance | Sessions, records, corrections, reports | Duplicate/access tests pass |
+| 10 | Attendance | Session and bulk attendance-record APIs | Initial marking API committed; corrections, reports and biometric integration pending |
 | 11 | Examinations | Schedules, marks, grading, publication | Regulation-based result workflow passes |
 | 12 | Finance | Fees, invoices, payments, receipts, refunds | Verification/reconciliation pass |
 | 13 | Timetable | Slots, rooms, faculty, conflict checks | Conflicts rejected |
